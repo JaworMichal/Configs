@@ -125,9 +125,9 @@ WORKDIR /root/data
 
 # customize shell
 RUN git clone https://github.com/ohmyzsh/ohmyzsh.git ../.oh-my-zsh
-RUN git clone https://github.com/MichaelSolotky/sandbox.git
-RUN cp sandbox/Configs/zshrc ../.zshrc
-RUN cp sandbox/Configs/vimrc ../.vimrc
+RUN git clone https://github.com/JaworMichal/Configs.git
+RUN cp Configs/zshrc ../.zshrc
+RUN cp Configs/vimrc ../.vimrc
 
 # configure jupyter
 RUN jupyter nbextension enable --py --sys-prefix widgetsnbextension

@@ -76,12 +76,11 @@ xmap <C-k>     <Plug>(neosnippet_expand_target)
 "endif 
 
 if &filetype == 'tex'
-  :set spell spelllang=en,ru
+  :set spell spelllang=en,pl
   :set spell
   nmap <F10> :w<CR>:make<CR>
 endif
 
-"  :set spell spelllang=en,ru
 "  :set spell
 "  nmap <F10> :w<CR>:make<CR>
 
